@@ -1,0 +1,58 @@
+
+🚀 Mock Spring Boot Server running on http://localhost:8080
+
+📝 Test Credentials:
+   Username: rass@example.com
+   Password: password123
+
+📍 Available endpoints:
+   POST /api/auth/login
+   POST /api/auth/refresh
+   GET  /api/protected/data
+
+Press Ctrl+C to stop
+
+POST /api/auth/login
+Login attempt: rass@example.com
+✓ Login successful
+POST /api/auth/login
+Login attempt: rass@example.com
+✓ Login successful
+POST /api/auth/login
+Login attempt: rass@example.com
+✓ Login successful
+POST /api/auth/login
+Login attempt: rass@example.com
+✓ Login successful
+POST /api/auth/login
+Login attempt: rass@example.com
+✓ Login successful
+POST /api/auth/login
+Login attempt: rass@example.com
+✓ Login successful
+POST /api/auth/login
+Login attempt: rass@example.com
+✓ Login successful
+POST /api/auth/login
+Login attempt: rass@example.com
+✓ Login successful
+POST /api/auth/login
+Login attempt: rass@example.com
+✓ Login successful
+POST /api/auth/login
+Login attempt: rass@example.com
+✓ Login successful
+POST /api/auth/login
+Login attempt: rass@example.com
+✓ Login successful
+POST /api/auth/login
+Login attempt: rass@example.com
+✓ Login successful
+POST /api/auth/login
+Login attempt: rass@example.com
+✓ Login successful
+POST /api/auth/login
+Login attempt: rass@example.com
+✓ Login successful
+GET /api/protected/data
+✓ Protected data accessed
